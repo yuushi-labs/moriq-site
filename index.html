@@ -30,7 +30,7 @@
 <h1>サーバーの管理を、ひとつのBotで。</h1>
 <p class="lead">荒らし対策から日々の交流まで、必要な機能を選んで使えるDiscord Botです。使い方は <code>.!help</code>（または <code>/help</code>）で確認できます。</p>
 <!-- INVITE_URL: replace the href below (id=invite) in both / and /en/ when the public invite URL arrives -->
-<a class="cta" id="invite" href="https://discord.com/oauth2/authorize?client_id=1579131179989344297&permissions=1100317453558&integration_type=0&scope=bot+applications.commands">Botを招待</a>
+<a class="cta" id="invite" href="https://discord.com/oauth2/authorize?client_id=1579131179989344297&permissions=1409571876086&integration_type=0&scope=bot+applications.commands">Botを招待</a>
 </div>
 <div class="note"><strong>導入の流れ：</strong> 1. Botを招待する　2. <code>/setup</code> で必要な設定をする　3. <code>.!help</code> で機能を確認する</div>
 <section id="features">
@@ -58,7 +58,8 @@
 <section>
 <h2>安全とプライバシー</h2>
 <details><summary>/suggest について</summary><p><code>/suggest</code> はスラッシュ専用です（<code>.!suggest</code> は使えません）。匿名設定時、投稿者名は公開されません。ただし投稿者IDはBotのデータに保存されます。</p></details>
-<details><summary>必要な権限</summary><p>コア権限は、チャンネルを見る／メッセージを送信／埋め込みリンク／メッセージ履歴を読む／メッセージの管理／メンバーをタイムアウト／キック／BAN／監査ログを見る、の9件です。ロール管理、チャンネル管理などは機能ごとに必要になります。</p></details>
+<details><summary>必要な権限</summary><p>コア権限は、チャンネルを見る／メッセージを送信／埋め込みリンク／メッセージ履歴を読む／メッセージの管理／メンバーをタイムアウト／キック／BAN／監査ログを見る、の9件です。ロール管理、チャンネル管理などは機能ごとに必要になります。サーバー管理は招待トラッカー・AutoMod同期・緊急時の招待一時停止用です。</p></details>
+<details><summary>ロール階層について</summary><p>Botのロールが、管理対象のロールより下にあると、ロールの付与や処罰ができません。必要に応じてBotのロールを上に調整してください。</p></details>
 <details><summary>対応言語</summary><p>Botとダッシュボードは現在日本語のみです。</p></details>
 <details><summary>管理者向けコマンド</summary><p><code>.!help</code> の管理者向けコマンドは、権限のある人にだけ表示されます。</p></details>
 </section>
