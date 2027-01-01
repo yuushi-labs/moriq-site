@@ -36,6 +36,7 @@ nav.main a[aria-current="page"]{color:var(--sage);box-shadow:inset 0 -3px 0 var(
 .cta:hover{background:#2f8f4e}
 .cta-ghost{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:13px 22px;border-radius:12px;border:1px solid var(--line);color:var(--sage);font-weight:700;text-decoration:none;background:transparent}
 .cta-ghost:hover{border-color:var(--green)}
+.tlink{display:inline-flex;align-items:center;min-height:44px;min-width:44px;padding:2px 4px;vertical-align:middle}
 /* sections */
 section{padding:44px 0}
 section + section{border-top:1px solid var(--line)}
@@ -92,5 +93,11 @@ small.copy{color:var(--muted)}
 }
 @media (max-width:400px){
   body{font-size:16px}
-  .cta,.cta-ghost{width:100%}
+  .wrap{padding:0 16px}
+  .hero-grid{grid-template-columns:minmax(0,1fr)}
+  .hero-grid>*{min-width:0}
+  .cta-row{flex-direction:column;flex-wrap:nowrap;max-width:100%}
+  .cta,.cta-ghost{width:100%;max-width:100%;min-width:0}
+  code{white-space:normal;overflow-wrap:anywhere}
 }
+img{max-width:100%}
