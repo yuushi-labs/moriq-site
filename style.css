@@ -113,3 +113,9 @@ small.copy{color:var(--muted)}
   code{white-space:normal;overflow-wrap:anywhere}
 }
 img{max-width:100%}
+/* 16ジャンル目次 */
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 8px}
+.toc a{display:inline-flex;align-items:center;min-height:44px;padding:6px 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg2);color:var(--sage);font-weight:600;font-size:15px;text-decoration:none}
+.toc a:hover{border-color:var(--green)}
+.toc a:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+details{scroll-margin-top:12px}

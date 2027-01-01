@@ -19,7 +19,7 @@
 <meta property="og:locale" content="ja_JP">
 <link rel="icon" href="/assets/hedgehog.webp">
 <meta name="theme-color" content="#0d1510">
-<link rel="stylesheet" href="/style.css?v=4">
+<link rel="stylesheet" href="/style.css?v=5">
 </head>
 <body>
 <a class="skip" href="#main">本文へスキップ</a>
@@ -31,6 +31,24 @@
 <section>
 <h1 style="color:var(--text);font-size:clamp(28px,5vw,42px);line-height:1.25;margin:6px 0 10px">機能の一覧</h1>
 <p class="sub">16ジャンルを紹介します。AIモデレーション、NGワード、自動ボイス（TempVoice）、キーワード自動応答、イベント募集は初期状態ではオフです。設定で有効にできます。コマンドのプレフィックスは <code>.!</code> です（例：<code>.!help</code>、<code>/help</code>）。</p><p class="sub">コマンドは原則 <code>/</code> と <code>.!</code> の両方で使えます。<code>/suggest</code> はスラッシュ専用です。</p>
+<nav class="toc" aria-label="ジャンルの目次">
+<a href="#moderation">モデレーション</a>
+<a href="#setup">設定・監査</a>
+<a href="#backup">バックアップ・運用</a>
+<a href="#antiraid">荒らし対策</a>
+<a href="#radar">レーダー</a>
+<a href="#roles">ロール管理</a>
+<a href="#verify">認証・案内</a>
+<a href="#voice">ボイス</a>
+<a href="#levels">レベル・ランキング</a>
+<a href="#sticky">固定メッセージ</a>
+<a href="#starboard">スターボード</a>
+<a href="#ticket">チケット</a>
+<a href="#daily">日常の便利</a>
+<a href="#poll">投票・抽選・イベント</a>
+<a href="#tags">タグ・自動応答</a>
+<a href="#info">情報・統計</a>
+</nav>
 <details id="moderation"><summary>モデレーション</summary><p><strong>できること：</strong>警告、タイムアウト、キック、BAN、処罰履歴の確認、メッセージの一括削除、低速モード、チャンネルロック</p><p><strong>便利な時：</strong>荒れた会話を止めたい、過去の対応を確認してから判断したい</p><p><strong>コマンド：</strong><code>/warn</code> <code>/timeout</code> <code>/kick</code> <code>/ban</code> <code>/history</code> <code>/purge</code> <code>/slowmode</code> <code>/lock</code> <code>/warnrule add</code></p><p><strong>注意：</strong>AIモデレーション（/ai）は初期オフ。warnruleは作成しただけでは有効にならず、toggleが必要です</p></details>
 <details id="setup"><summary>設定・監査</summary><p><strong>できること：</strong>初期設定、詳細な監査ログ、権限の点検</p><p><strong>便利な時：</strong>導入直後の設定、「誰が何をしたか」を後で追いたい</p><p><strong>コマンド：</strong><code>/setup</code> <code>/logging status</code> <code>/logging channel</code> <code>/logging retention</code> <code>/audit permissions</code></p><p><strong>注意：</strong>詳細監査ログは初期オフ。送信先は非公開チャンネルのみです</p></details>
 <details id="backup"><summary>バックアップ・運用</summary><p><strong>できること：</strong>サーバー構成の保存・一覧・プレビュー・復元、定期アナウンス</p><p><strong>便利な時：</strong>大きな設定変更の前、決まったお知らせを繰り返したい</p><p><strong>コマンド：</strong><code>/backup create</code> <code>/backup list</code> <code>/backup preview</code> <code>/backup restore</code> <code>/backup auto toggle</code> <code>/announce add</code></p><p><strong>注意：</strong>最大3枠。自動保存と定期アナウンスは初期オフ。復元・削除はサーバーオーナーのみ</p></details>
@@ -58,5 +76,13 @@
 <span class="spacer"></span>
 <a href="/en/features/">English</a>
 </div><div class="wrap"><small class="copy">Moriq</small></div></footer>
+<script>
+(function(){
+  function openById(h){var d=h&&document.getElementById(h.slice(1));if(d&&d.tagName==="DETAILS")d.open=true}
+  document.querySelectorAll(".toc a").forEach(function(a){a.addEventListener("click",function(){openById(a.getAttribute("href"))})});
+  addEventListener("hashchange",function(){openById(location.hash)});
+  openById(location.hash);
+})();
+</script>
 </body>
 </html>

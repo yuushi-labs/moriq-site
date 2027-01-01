@@ -19,7 +19,7 @@
 <meta property="og:locale" content="en_US">
 <link rel="icon" href="/assets/hedgehog.webp">
 <meta name="theme-color" content="#0d1510">
-<link rel="stylesheet" href="/style.css?v=4">
+<link rel="stylesheet" href="/style.css?v=5">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -31,6 +31,24 @@
 <section>
 <h1 style="color:var(--text);font-size:clamp(28px,5vw,42px);line-height:1.25;margin:6px 0 10px">Features</h1>
 <p class="sub">Sixteen areas, in one place. AI moderation, blocked words, temp voice, keyword auto replies and event sign-ups are off by default — turn them on in settings. The command prefix is <code>.!</code> (for example <code>.!help</code> or <code>/help</code>).</p><p class="sub">Most commands work with both <code>/</code> and <code>.!</code>. <code>/suggest</code> is slash only. Bot messages are in Japanese only.</p>
+<nav class="toc" aria-label="Categories">
+<a href="#moderation">Moderation</a>
+<a href="#setup">Setup & audit</a>
+<a href="#backup">Backup & operations</a>
+<a href="#antiraid">Anti-raid</a>
+<a href="#radar">Radar</a>
+<a href="#roles">Role management</a>
+<a href="#verify">Verification & welcome</a>
+<a href="#voice">Voice</a>
+<a href="#levels">Levels & ranking</a>
+<a href="#sticky">Pinned messages</a>
+<a href="#starboard">Starboard</a>
+<a href="#ticket">Tickets</a>
+<a href="#daily">Everyday utilities</a>
+<a href="#poll">Polls, giveaways & events</a>
+<a href="#tags">Tags & auto replies</a>
+<a href="#info">Info & statistics</a>
+</nav>
 <details id="moderation"><summary>Moderation</summary><p><strong>What it does:</strong> warnings, timeouts, kicks, bans, punishment history, bulk delete, slowmode, channel lock</p><p><strong>Handy when:</strong> a conversation gets heated, or you want to check past actions before deciding</p><p><strong>Commands:</strong> <code>/warn</code> <code>/timeout</code> <code>/kick</code> <code>/ban</code> <code>/history</code> <code>/purge</code> <code>/slowmode</code> <code>/lock</code> <code>/warnrule add</code></p><p><strong>Note:</strong> AI moderation (/ai) is off by default. A new warn rule does nothing until you toggle it on</p></details>
 <details id="setup"><summary>Setup & audit</summary><p><strong>What it does:</strong> initial setup, detailed audit logs, permission checks</p><p><strong>Handy when:</strong> you've just added the bot, or need to trace who did what</p><p><strong>Commands:</strong> <code>/setup</code> <code>/logging status</code> <code>/logging channel</code> <code>/logging retention</code> <code>/audit permissions</code></p><p><strong>Note:</strong> detailed logging is off by default and can only post to a private channel</p></details>
 <details id="backup"><summary>Backup & operations</summary><p><strong>What it does:</strong> save, list, preview and restore server structure; scheduled announcements</p><p><strong>Handy when:</strong> before a big settings change, or for notices you repeat</p><p><strong>Commands:</strong> <code>/backup create</code> <code>/backup list</code> <code>/backup preview</code> <code>/backup restore</code> <code>/backup auto toggle</code> <code>/announce add</code></p><p><strong>Note:</strong> up to 3 slots. Auto backup and scheduled announcements are off by default. Only the server owner can restore or delete</p></details>
@@ -58,5 +76,13 @@
 <span class="spacer"></span>
 <a href="/features/">日本語</a>
 </div><div class="wrap"><small class="copy">Moriq</small></div></footer>
+<script>
+(function(){
+  function openById(h){var d=h&&document.getElementById(h.slice(1));if(d&&d.tagName==="DETAILS")d.open=true}
+  document.querySelectorAll(".toc a").forEach(function(a){a.addEventListener("click",function(){openById(a.getAttribute("href"))})});
+  addEventListener("hashchange",function(){openById(location.hash)});
+  openById(location.hash);
+})();
+</script>
 </body>
 </html>
