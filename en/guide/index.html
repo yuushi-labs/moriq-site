@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Guide | Moriq</title>
+<meta name="description" content="How to set up Moriq: permissions, safety, privacy and FAQ.">
+<link rel="canonical" href="https://moriq.tkit.fyi/en/guide/">
+<link rel="alternate" hreflang="ja" href="https://moriq.tkit.fyi/guide/">
+<link rel="alternate" hreflang="en" href="https://moriq.tkit.fyi/en/guide/">
+<link rel="alternate" hreflang="x-default" href="https://moriq.tkit.fyi/guide/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Moriq">
+<meta property="og:title" content="Guide | Moriq">
+<meta property="og:description" content="Setup steps, permissions, safety and FAQ.">
+<meta property="og:url" content="https://moriq.tkit.fyi/en/guide/">
+<meta property="og:image" content="https://moriq.tkit.fyi/assets/hedgehog.png">
+<meta property="og:locale" content="en_US">
+<link rel="icon" href="/assets/hedgehog.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="/en/guide/"><img src="/assets/hedgehog.png" alt="" width="40" height="40">Moriq</a>
+<nav class="main" aria-label="Main"><a href="/en/">Top</a><a href="/en/features/">Features</a><a href="/en/guide/" aria-current="page">Guide</a><a class="lang" href="/guide/">日本語</a></nav>
+</div></header>
+<main><div class="wrap">
+<section>
+<h1 style="color:var(--text);font-size:clamp(28px,5vw,42px);line-height:1.25;margin:6px 0 10px">Guide</h1>
+<p class="sub">From your first invite to permissions, safety, and where to get help.</p>
+
+<h2>Getting started</h2>
+<ol class="steps">
+<li><div><h3>Invite the bot</h3><p>Add Moriq with the button below. The invite does not request Administrator permission.</p><p><a class="cta" href="https://discord.com/oauth2/authorize?client_id=1579131179989344297&permissions=1409571876086&integration_type=0&scope=bot+applications.commands">Invite the bot</a></p></div></li>
+<li><div><h3>Run setup</h3><p>Run <code>/setup</code>, then turn on the features you want.</p></div></li>
+<li><div><h3>Check the commands</h3><p>Type <code>.!help</code> or <code>/help</code>. In <code>.!help</code>, admin commands are shown only to people with permission.</p></div></li>
+</ol>
+
+<h2>Permissions</h2>
+<p class="sub">Permissions included in the invite link. Administrator permission is not required. Some are granted later, when you enable the features that need them.</p>
+<ul class="perms">
+<li><span class="name">View Channels</span><span class="why">to read your server's channels</span></li>
+<li><span class="name">Send Messages</span><span class="why">to post replies and notices</span></li>
+<li><span class="name">Embed Links</span><span class="why">to send embed messages</span></li>
+<li><span class="name">Read Message History</span><span class="why">to check earlier messages</span></li>
+<li><span class="name">Manage Messages</span><span class="why">for anti-raid and cleanup</span></li>
+<li><span class="name">Timeout Members</span><span class="why">for staged moderation</span></li>
+<li><span class="name">Kick Members</span><span class="why">for moderation</span></li>
+<li><span class="name">Ban Members</span><span class="why">for moderation</span></li>
+<li><span class="name">View Audit Log</span><span class="why">to review admin history</span></li>
+<li><span class="name">Manage Roles / Manage Channels</span><span class="why">needed by verification, level rewards, tickets, TempVoice and more</span></li>
+<li><span class="name">Move Members / Create Threads</span><span class="why">for TempVoice room moves and <code>/suggest</code> auto-threads</span></li>
+<li><span class="name">Manage Server</span><span class="why">for the invite tracker, AutoMod sync, and pausing invites in an emergency</span></li>
+</ul>
+<div class="band"><p>If the bot's role is below the roles it manages, it cannot grant roles or moderate those members. Move the bot's role up as needed.</p></div>
+
+<h2>Safety and privacy</h2>
+<details><summary>About the suggestion box (/suggest)</summary><p><code>/suggest</code> is slash-only (<code>.!suggest</code> is not available). In anonymous mode, your name isn't shown. Your user ID is still stored in the bot's data. An admin sets the destination channel first.</p></details>
+<details><summary>Is everything enabled by default?</summary><p>No. AI moderation, blocked words, temp voice, keyword auto replies and event sign-ups are off by default. You can turn them on in settings.</p></details>
+<details><summary>What language is the bot in?</summary><p>The bot and dashboard are currently in Japanese only.</p></details>
+
+<h2>FAQ</h2>
+<details><summary>How do I use commands?</summary><p>Start with <code>/</code> or <code>.!</code> (for example <code>/help</code> or <code>.!help</code>).</p></details>
+<details><summary>Is Administrator permission required?</summary><p>No. The invite does not request it; grant the permissions for the features you use.</p></details>
+<details><summary>Where can I get help?</summary><p>Contact us at <a href="mailto:bot@tkit.fyi">bot@tkit.fyi</a> or on <a href="https://github.com/yuushi-labs">GitHub</a>.</p></details>
+</section>
+</div></main>
+<footer><div class="wrap foot">
+<a href="mailto:bot@tkit.fyi">bot@tkit.fyi</a>
+<a href="https://github.com/yuushi-labs">GitHub</a>
+<span class="spacer"></span>
+<a href="/guide/">日本語</a>
+</div><div class="wrap"><small class="copy">Moriq</small></div></footer>
+</body>
+</html>

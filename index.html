@@ -3,8 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
 <title>Moriq｜サーバーの管理を、ひとつのBotで</title>
-<meta name="description" content="MoriqはDiscordサーバーの運営を助けるBotです。.!helpで機能を確認できます。">
+<meta name="description" content="モデレーション、荒らし対策、認証、チケット、レベル、投票まで。日本語で使えるDiscord Bot、Moriq。">
 <link rel="canonical" href="https://moriq.tkit.fyi/">
 <link rel="alternate" hreflang="ja" href="https://moriq.tkit.fyi/">
 <link rel="alternate" hreflang="en" href="https://moriq.tkit.fyi/en/">
@@ -21,59 +22,56 @@
 </head>
 <body>
 <header><div class="wrap nav">
-<a class="brand" href="/"><img src="/assets/hedgehog.png" alt=""> Moriq</a>
-<nav><a href="#features">機能</a><a href="#faq">FAQ</a><a href="/en/">English</a></nav>
+<a class="brand" href="/"><img src="/assets/hedgehog.png" alt="" width="40" height="40">Moriq</a>
+<nav class="main" aria-label="Main"><a href="/" aria-current="page">トップ</a><a href="/features/">機能</a><a href="/guide/">ガイド</a><a class="lang" href="/en/">English</a></nav>
 </div></header>
-<main class="wrap">
-<div class="hero">
-<img src="/assets/hedgehog.png" alt="Moriqのハリネズミアイコン">
+<main>
+<div class="hero"><div class="wrap hero-grid">
+<div>
 <h1>サーバーの管理を、ひとつのBotで。</h1>
-<p class="lead">荒らし対策から日々の交流まで、必要な機能を選んで使えるDiscord Botです。使い方は <code>.!help</code>（または <code>/help</code>）で確認できます。</p>
-<!-- INVITE_URL: replace the href below (id=invite) in both / and /en/ when the public invite URL arrives -->
-<a class="cta" id="invite" href="https://discord.com/oauth2/authorize?client_id=1579131179989344297&permissions=1409571876086&integration_type=0&scope=bot+applications.commands">Botを招待</a>
+<p class="lead">荒らし対策から日々の交流まで、必要な機能を選んで使えるDiscord Botです。コマンドは <code>.!help</code>（または <code>/help</code>）で確認できます。</p>
+<div class="cta-row">
+<a class="cta" href="https://discord.com/oauth2/authorize?client_id=1579131179989344297&permissions=1409571876086&integration_type=0&scope=bot+applications.commands">Botを招待する</a>
+<a class="cta-ghost" href="/features/">機能を見る</a>
 </div>
-<div class="note"><strong>導入の流れ：</strong> 1. Botを招待する　2. <code>/setup</code> で必要な設定をする　3. <code>.!help</code> で機能を確認する</div>
-<section id="features">
-<h2>機能ジャンル（16）</h2>
-<p class="section-lead">AIモデレーション、NGワード、TempVoice、キーワード自動応答、イベント募集などは既定OFFです。設定で有効化できるものとして紹介しています。</p>
-<div class="grid">
-<article class="card"><h3>モデレーション</h3><p>警告・タイムアウト・キック・BANと処罰の履歴</p></article>
-<article class="card"><h3>設定・監査</h3><p>初期設定、詳細監査ログ、権限監査</p></article>
-<article class="card"><h3>バックアップ・運用</h3><p>サーバー構成の保存と復元、定期アナウンス</p></article>
-<article class="card"><h3>荒らし対策</h3><p>連投・レイド・破壊行為の検知と緊急ロックダウン</p></article>
-<article class="card"><h3>レーダー</h3><p>新規参加者のリスクを根拠付きで確認</p></article>
-<article class="card"><h3>ロール管理</h3><p>ロールパネル、期限付きロール、再参加時のロール復元</p></article>
-<article class="card"><h3>認証・案内</h3><p>認証パネル、入退室メッセージ、自動ロール</p></article>
-<article class="card"><h3>ボイス</h3><p>入ると自分の部屋ができる自動ボイスチャンネル</p></article>
-<article class="card"><h3>レベル・ランキング</h3><p>XP、ランキング、報酬ロール</p></article>
-<article class="card"><h3>固定メッセージ</h3><p>大事な案内をチャンネル下部に残す</p></article>
-<article class="card"><h3>スターボード</h3><p>リアクションを集めた投稿を紹介</p></article>
-<article class="card"><h3>チケット</h3><p>ボタン1つで問い合わせ用チャンネル</p></article>
-<article class="card"><h3>日常の便利</h3><p>サイコロ、Embed、リマインダー、AFK、目安箱</p></article>
-<article class="card"><h3>投票・抽選・イベント</h3><p>投票、抽選、イベント募集</p></article>
-<article class="card"><h3>タグ・自動応答</h3><p>よく使う文面の呼び出しとキーワード応答</p></article>
-<article class="card"><h3>情報・統計</h3><p>ユーザー情報、サーバー統計、招待トラッカー</p></article>
 </div>
-</section>
+<figure class="arch"><img src="/assets/hedgehog.png" alt="Moriqのハリネズミアイコン" width="640" height="640"><figcaption>Moriq</figcaption></figure>
+</div></div>
+
+<div class="wrap">
 <section>
-<h2>安全とプライバシー</h2>
-<details><summary>/suggest について</summary><p><code>/suggest</code> はスラッシュ専用です（<code>.!suggest</code> は使えません）。匿名設定時、投稿者名は公開されません。ただし投稿者IDはBotのデータに保存されます。</p></details>
-<details><summary>必要な権限</summary><p>コア権限は、チャンネルを見る／メッセージを送信／埋め込みリンク／メッセージ履歴を読む／メッセージの管理／メンバーをタイムアウト／キック／BAN／監査ログを見る、の9件です。ロール管理、チャンネル管理などは機能ごとに必要になります。サーバー管理は招待トラッカー・AutoMod同期・緊急時の招待一時停止用です。</p></details>
-<details><summary>ロール階層について</summary><p>Botのロールが、管理対象のロールより下にあると、ロールの付与や処罰ができません。必要に応じてBotのロールを上に調整してください。</p></details>
-<details><summary>対応言語</summary><p>Botとダッシュボードは現在日本語のみです。</p></details>
-<details><summary>管理者向けコマンド</summary><p><code>.!help</code> の管理者向けコマンドは、権限のある人にだけ表示されます。</p></details>
+<h2>できることの中心</h2>
+<p class="sub">全部を一度に使う必要はありません。サーバーに合わせて、必要なものだけ有効にできます。</p>
+<div class="rows">
+<div class="row"><h3>荒らし対策とモデレーション</h3><div><p>連投やレイドを検知して緊急ロックダウン。警告・タイムアウト・キック・BANの処罰と履歴までそろえて、荒らしに強い土台を作ります。</p><a class="more" href="/features/">機能一覧で見る</a></div></div>
+<div class="row"><h3>認証・案内</h3><div><p>認証パネルで参加の入口をそろえ、入退室メッセージや自動ロールで、新しい人を迷わせない案内にします。</p><a class="more" href="/features/">機能一覧で見る</a></div></div>
+<div class="row"><h3>チケット</h3><div><p>ボタンひとつで、問い合わせ専用のチャンネルが開きます。担当者と利用者のやり取りを、サーバー内に閉じて片付けられます。</p><a class="more" href="/features/">機能一覧で見る</a></div></div>
+<div class="row"><h3>交流と参加</h3><div><p>レベルとランキング、投票・抽選・イベント募集で、静かになりがちなチャンネルにも参加する理由を増やします。</p><a class="more" href="/features/">機能一覧で見る</a></div></div>
+</div>
 </section>
-<section id="faq">
-<h2>FAQ</h2>
-<details><summary>コマンドはどう打つ？</summary><p><code>/</code> か <code>.!</code> で始めます（例：<code>/help</code>、<code>.!help</code>）。<code>/suggest</code> はスラッシュ専用です。</p></details>
-<details><summary>管理者権限は必須？</summary><p>必須ではありません。使う機能に合わせた権限を付けてください。</p></details>
-<details><summary>英語で使える？</summary><p>Botとダッシュボードは現在日本語のみです。</p></details>
-<details><summary>最初から全部の機能が動きますか？</summary><p>いいえ。AIモデレーション、NGワード、自動ボイス、キーワード自動応答、イベント募集は初期状態ではオフです。設定で有効にできます。</p></details>
+
+<section>
+<h2>はじめ方は3つだけ</h2>
+<ol class="steps">
+<li><div><h3>Botをサーバーに招待する</h3><p>招待リンクからBotを追加します。管理者権限は要求しません。</p></div></li>
+<li><div><h3>初期設定をして、使う機能を選ぶ</h3><p><code>/setup</code> で基本設定をし、使いたい機能を個別に有効にします。初期状態でオフの機能もあります。</p></div></li>
+<li><div><h3>コマンドを確認する</h3><p><code>.!help</code> か <code>/help</code> で、使えるコマンドを確認できます。</p></div></li>
+</ol>
+<p><a class="cta-ghost" href="/guide/">権限と設定の詳しい説明へ</a></p>
 </section>
+
+<section class="closing">
+<h2>まず、入口だけ用意しませんか。</h2>
+<div class="band"><p>Bot本体とWebダッシュボードの表示・返信は、現在日本語のみです。意見箱（<code>/suggest</code>）は匿名設定時、投稿者名は公開されません（ただし投稿者IDはBotのデータに保存されます）。</p></div>
+<div class="cta-row"><a class="cta" href="https://discord.com/oauth2/authorize?client_id=1579131179989344297&permissions=1409571876086&integration_type=0&scope=bot+applications.commands">Botを招待する</a><a class="cta-ghost" href="mailto:bot@tkit.fyi">サポートへ連絡する</a></div>
+</section>
+</div>
 </main>
-<footer><div class="wrap">
-<p>サポート連絡先：<a href="mailto:bot@tkit.fyi">bot@tkit.fyi</a>／<a href="https://github.com/yuushi-labs">GitHub</a></p>
-<p><a href="/en/">English</a></p>
-</div></footer>
+<footer><div class="wrap foot">
+<a href="mailto:bot@tkit.fyi">bot@tkit.fyi</a>
+<a href="https://github.com/yuushi-labs">GitHub</a>
+<span class="spacer"></span>
+<a href="/en/">English</a>
+</div><div class="wrap"><small class="copy">Moriq</small></div></footer>
 </body>
 </html>
