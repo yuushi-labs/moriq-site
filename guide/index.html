@@ -35,7 +35,7 @@
 <h2>導入の流れ</h2>
 <ol class="steps">
 <li><div><h3>Botを招待する</h3><p>下のボタンからBotを追加します。招待時に管理者権限は要求されません。</p><p><a class="cta" href="https://discord.com/oauth2/authorize?client_id=1579131179989344297&permissions=1409571876086&integration_type=0&scope=bot+applications.commands">Botを招待する</a></p></div></li>
-<li><div><h3>初期設定をする</h3><p><code>/setup</code> で基本設定をし、使う機能を個別に有効にします。</p></div></li>
+<li><div><h3>初期設定をする</h3><p><code>/setup</code> で基本設定をし、使う機能を個別に有効にします。</p><p>実行するには「サーバーの管理」権限（または管理者）が必要です。</p><p>全7ページあります。最後に「✅ 設定を保存して完了」を押して保存してください。</p><p>お試し監視は初期状態でONです。OFFにするまで、荒らし検知による自動処罰はされず、検知ログのみ残ります。</p><p>設定はあとから<a class="tlink" href="https://bot.tkit.fyi/">Webダッシュボード</a>でも確認・変更できます。</p></div></li>
 <li><div><h3>コマンドを確認する</h3><p><code>.!help</code> か <code>/help</code> で確認できます。<code>.!help</code> の管理者向けコマンドは、権限のある人にだけ表示されます。</p></div></li>
 </ol>
 
@@ -54,6 +54,10 @@
 <li><span class="name">ロールの管理／チャンネルの管理</span><span class="why">認証・レベル報酬・チケット・TempVoiceなど、使う機能によって必要</span></li>
 <li><span class="name">メンバーを移動／スレッド作成</span><span class="why">TempVoiceの部屋移動、<code>/suggest</code> の自動スレッド作成に必要</span></li>
 <li><span class="name">サーバーの管理</span><span class="why">招待トラッカー・AutoMod同期・緊急時の招待一時停止用</span></li>
+<li><span class="name">Webhookの管理</span><span class="why">許可していないWebhookの自動削除（その設定をONにした場合）に必要</span></li>
+<li><span class="name">ファイルを添付</span><span class="why">チケットの会話ログをファイルで送るため</span></li>
+<li><span class="name">スレッドでメッセージを送信</span><span class="why">スレッド内に返信・案内を投稿するため</span></li>
+<li><span class="name">@everyoneにメンション／リアクションを追加／外部の絵文字を使う</span><span class="why">招待URLに含まれる権限です。不要な場合は、招待時の画面でチェックを外せます</span></li>
 </ul>
 <div class="band"><p>Botのロールが、管理対象のロールより下にあると、ロールの付与や処罰ができません。必要に応じてBotのロールを上に調整してください。</p></div>
 
@@ -71,6 +75,7 @@
 <footer><div class="wrap foot">
 <a href="mailto:bot@tkit.fyi">bot@tkit.fyi</a>
 <a href="https://github.com/yuushi-labs">GitHub</a>
+<a href="https://bot.tkit.fyi/">Webダッシュボード</a>
 <span class="spacer"></span>
 <a href="/en/guide/">English</a>
 </div><div class="wrap"><small class="copy">Moriq</small></div></footer>

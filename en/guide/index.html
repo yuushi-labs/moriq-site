@@ -35,7 +35,7 @@
 <h2>Getting started</h2>
 <ol class="steps">
 <li><div><h3>Invite the bot</h3><p>Add Moriq with the button below. The invite does not request Administrator permission.</p><p><a class="cta" href="https://discord.com/oauth2/authorize?client_id=1579131179989344297&permissions=1409571876086&integration_type=0&scope=bot+applications.commands">Invite the bot</a></p></div></li>
-<li><div><h3>Run setup</h3><p>Run <code>/setup</code>, then turn on the features you want.</p></div></li>
+<li><div><h3>Run setup</h3><p>Run <code>/setup</code>, then turn on the features you want.</p><p>You need the Manage Server permission (or Administrator).</p><p>Setup has 7 pages. Press the save button at the end (「✅ 設定を保存して完了」).</p><p>Dry-run monitoring is on by default. Until you turn it off, anti-raid detection does not punish anyone automatically; detections are only logged.</p><p>You can also review and change settings in the <a class="tlink" href="https://bot.tkit.fyi/">web dashboard</a> (Japanese).</p></div></li>
 <li><div><h3>Check the commands</h3><p>Type <code>.!help</code> or <code>/help</code>. In <code>.!help</code>, admin commands are shown only to people with permission.</p></div></li>
 </ol>
 
@@ -54,6 +54,10 @@
 <li><span class="name">Manage Roles / Manage Channels</span><span class="why">needed by verification, level rewards, tickets, TempVoice and more</span></li>
 <li><span class="name">Move Members / Create Threads</span><span class="why">for TempVoice room moves and <code>/suggest</code> auto-threads</span></li>
 <li><span class="name">Manage Server</span><span class="why">for the invite tracker, AutoMod sync, and pausing invites in an emergency</span></li>
+<li><span class="name">Manage Webhooks</span><span class="why">to auto-delete webhooks you have not allowed (if you turn that setting on)</span></li>
+<li><span class="name">Attach Files</span><span class="why">to send ticket transcripts as files</span></li>
+<li><span class="name">Send Messages in Threads</span><span class="why">to post replies and notices inside threads</span></li>
+<li><span class="name">Mention @everyone / Add Reactions / Use External Emojis</span><span class="why">included in the invite link; you can untick them on the invite screen if you don't want them</span></li>
 </ul>
 <div class="band"><p>If the bot's role is below the roles it manages, it cannot grant roles or moderate those members. Move the bot's role up as needed.</p></div>
 
@@ -71,6 +75,7 @@
 <footer><div class="wrap foot">
 <a href="mailto:bot@tkit.fyi">bot@tkit.fyi</a>
 <a href="https://github.com/yuushi-labs">GitHub</a>
+<a href="https://bot.tkit.fyi/">Web dashboard (Japanese)</a>
 <span class="spacer"></span>
 <a href="/guide/">日本語</a>
 </div><div class="wrap"><small class="copy">Moriq</small></div></footer>
