@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moriq｜サーバーの管理を、ひとつのBotで</title>
+<meta name="description" content="MoriqはDiscordサーバーの運営を助けるBotです。.!helpで機能を確認できます。">
+<link rel="canonical" href="https://moriq.tkit.fyi/">
+<link rel="alternate" hreflang="ja" href="https://moriq.tkit.fyi/">
+<link rel="alternate" hreflang="en" href="https://moriq.tkit.fyi/en/">
+<link rel="alternate" hreflang="x-default" href="https://moriq.tkit.fyi/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Moriq">
+<meta property="og:title" content="Moriq｜サーバーの管理を、ひとつのBotで">
+<meta property="og:description" content="モデレーション、荒らし対策、認証、チケット、レベル、投票まで。日本語で使えるDiscord Bot。">
+<meta property="og:url" content="https://moriq.tkit.fyi/">
+<meta property="og:image" content="https://moriq.tkit.fyi/assets/hedgehog.png">
+<meta property="og:locale" content="ja_JP">
+<link rel="icon" href="/assets/hedgehog.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="/"><img src="/assets/hedgehog.png" alt=""> Moriq</a>
+<nav><a href="#features">機能</a><a href="#faq">FAQ</a><a href="/en/">English</a></nav>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<img src="/assets/hedgehog.png" alt="Moriqのハリネズミアイコン">
+<h1>サーバーの管理を、ひとつのBotで。</h1>
+<p class="lead">荒らし対策から日々の交流まで、必要な機能を選んで使えるDiscord Botです。使い方は <code>.!help</code>（または <code>/help</code>）で確認できます。</p>
+<!-- INVITE_URL: replace the href below (id=invite) in both / and /en/ when the public invite URL arrives -->
+<a class="cta" id="invite" href="#">招待URLは準備中です</a>
+</div>
+<div class="note"><strong>導入の流れ：</strong> 1. Botを招待する　2. <code>/setup</code> で必要な設定をする　3. <code>.!help</code> で機能を確認する</div>
+<section id="features">
+<h2>機能ジャンル（16）</h2>
+<p class="lead">AIモデレーション、NGワード、TempVoice、キーワード自動応答、イベント募集などは既定OFFです。設定で有効化できるものとして紹介しています。</p>
+<div class="grid">
+<article class="card"><h3>モデレーション</h3><p>警告・タイムアウト・キック・BANと処罰の履歴</p></article>
+<article class="card"><h3>設定・監査</h3><p>初期設定、詳細監査ログ、権限監査</p></article>
+<article class="card"><h3>バックアップ・運用</h3><p>サーバー構成の保存と復元、定期アナウンス</p></article>
+<article class="card"><h3>荒らし対策</h3><p>連投・レイド・破壊行為の検知と緊急ロックダウン</p></article>
+<article class="card"><h3>レーダー</h3><p>新規参加者のリスクを根拠付きで確認</p></article>
+<article class="card"><h3>ロール管理</h3><p>ロールパネル、期限付きロール、再参加時のロール復元</p></article>
+<article class="card"><h3>認証・案内</h3><p>認証パネル、入退室メッセージ、自動ロール</p></article>
+<article class="card"><h3>ボイス</h3><p>入ると自分の部屋ができる自動ボイスチャンネル</p></article>
+<article class="card"><h3>レベル・ランキング</h3><p>XP、ランキング、報酬ロール</p></article>
+<article class="card"><h3>固定メッセージ</h3><p>大事な案内をチャンネル下部に残す</p></article>
+<article class="card"><h3>スターボード</h3><p>リアクションを集めた投稿を紹介</p></article>
+<article class="card"><h3>チケット</h3><p>ボタン1つで問い合わせ用チャンネル</p></article>
+<article class="card"><h3>日常の便利</h3><p>サイコロ、Embed、リマインダー、AFK、目安箱</p></article>
+<article class="card"><h3>投票・抽選・イベント</h3><p>投票、抽選、イベント募集</p></article>
+<article class="card"><h3>タグ・自動応答</h3><p>よく使う文面の呼び出しとキーワード応答</p></article>
+<article class="card"><h3>情報・統計</h3><p>ユーザー情報、サーバー統計、招待トラッカー</p></article>
+</div>
+</section>
+<section>
+<h2>安全とプライバシー</h2>
+<details><summary>/suggest について</summary><p><code>/suggest</code> はスラッシュ専用です（<code>.!suggest</code> は使えません）。匿名設定時、投稿者名は公開されません。ただし投稿者IDはBotのデータに保存されます。</p></details>
+<details><summary>必要な権限</summary><p>コア権限は、チャンネルを見る／メッセージを送信／埋め込みリンク／メッセージ履歴を読む／メッセージの管理／メンバーをタイムアウト／キック／BAN／監査ログを見る、の9件です。ロール管理、チャンネル管理などは機能ごとに必要になります。</p></details>
+<details><summary>対応言語</summary><p>Botとダッシュボードは現在日本語のみです。</p></details>
+<details><summary>管理者向けコマンド</summary><p><code>.!help</code> の管理者向けコマンドは、権限のある人にだけ表示されます。</p></details>
+</section>
+<section id="faq">
+<h2>FAQ</h2>
+<details><summary>コマンドはどう打つ？</summary><p><code>/</code> か <code>.!</code> で始めます（例：<code>/help</code>、<code>.!help</code>）。<code>/suggest</code> はスラッシュ専用です。</p></details>
+<details><summary>管理者権限は必須？</summary><p>必須ではありません。使う機能に合わせた権限を付けてください。</p></details>
+<details><summary>英語で使える？</summary><p>Botとダッシュボードは現在日本語のみです。</p></details>
+<details><summary>最初から全部の機能が動きますか？</summary><p>いいえ。AIモデレーション、NGワード、自動ボイス、キーワード自動応答、イベント募集は初期状態ではオフです。設定で有効にできます。</p></details>
+</section>
+</main>
+<footer><div class="wrap">
+<p>サポート連絡先：<a href="mailto:bot@tkit.fyi">bot@tkit.fyi</a>／<a href="https://github.com/yuushi-labs">GitHub</a></p>
+<p><a href="/en/">English</a></p>
+</div></footer>
+</body>
+</html>
